@@ -59,10 +59,10 @@ lightbox2:
     url: https://lokeshdhakar.com/projects/lightbox2/#license
     gpl-compatible: true
   js:
-    js/lightbox2-2.11.3/dist/js/lightbox.min.js: {}
+    js/lightbox2-2.12.0/dist/js/lightbox.min.js: {}
   css:
     component:
-      js/lightbox2-2.11.3/dist/css/lightbox.min.css: {}
+      js/lightbox2-2.12.0/dist/css/lightbox.min.css: {}
 
 barrio.theme:
   # We now only want the beo.routines.js, not the css

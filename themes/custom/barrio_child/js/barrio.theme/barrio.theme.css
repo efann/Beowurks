@@ -1,6 +1,6 @@
 /**
- * Updated November 25, 2026
- */
+ * Updated on December 1, 2026
+*/
 
 h1.title
 {
@@ -10,6 +10,8 @@ h1.title
 #main-wrapper
 {
   min-height: 550px;
+  padding-top: 75px;
+  transition: padding-top 0.3s ease;
 }
 
 /* Looks like 992 is the new mobile navicon */
@@ -18,6 +20,7 @@ h1.title
   #main-wrapper
   {
     min-height: 850px;
+    padding-top: 115px;
   }
 }
 
@@ -58,6 +61,7 @@ h1.title
   Navbars & Menu items.
 */
 
+
 /*
   By the way, the top for #navbar-main is being handled
   dynamically by Routines.onResizeNavbarMain()
@@ -69,19 +73,21 @@ h1.title
   margin: 0;
 }
 
-.navbar
+.header
 {
-  position: static;
+  position: fixed;
+  left: 0;
+  right: 0;
+  z-index: 1030;
 }
 
 .navbar-toggler
 {
   background-color: gray;
-  position: absolute;
+  position: fixed;
   top: 10px;
   right: 15px;
 
-  float: right;
   padding: 9px 10px;
   margin-right: 15px;
   margin-top: 8px;
@@ -168,7 +174,7 @@ h1.title
 {
   .navbar-collapse
   {
-    position: absolute;
+    position: fixed;
     width: 150px;
     top: 60px;
     right: 30px;
@@ -333,89 +339,6 @@ a.dialogbox-image img:hover
   {
     max-height: 415px;
   }
-}
-
-/*----------------------------------------------------------------------------------------*/
-/*
-  jQuery UI
-*/
-
-.ui-dialog
-{
-  z-index: 99999;
-}
-
-.ui-dialog .ui-dialog-titlebar
-{
-  padding: 0.1em 1.0em;
-}
-
-.ui-dialog .ui-dialog-content
-{
-  padding: 0;
-}
-
-.ui-corner-all
-{
-  border-top-left-radius: 0;
-  border-top-right-radius: 0;
-  border-bottom-left-radius: 0;
-  border-bottom-right-radius: 0;
-}
-
-.ui-tabs-vertical
-{
-  width: 100%;
-}
-
-.ui-tabs-vertical .ui-tabs-nav .ui-tabs-anchor
-{
-  width: 100%;
-}
-
-.ui-tabs-vertical .ui-tabs-nav
-{
-  padding: .2em .1em .2em .2em;
-  float: left;
-  width: 12em;
-}
-
-.ui-tabs-vertical .ui-tabs-nav li
-{
-  clear: left;
-  width: 100%;
-  border-bottom-width: 1px !important;
-  border-right-width: 0 !important;
-  margin: 0 -1px .2em 0;
-}
-
-.ui-tabs-vertical .ui-tabs-nav li a
-{
-  display: block;
-}
-
-.ui-tabs-vertical .ui-tabs-nav li.ui-tabs-active
-{
-  padding-bottom: 0;
-  padding-right: 0.1em;
-  border-right-width: 1px;
-}
-
-.ui-tabs-vertical .ui-tabs-panel
-{
-  padding: 1.0em;
-  float: left;
-  width: 100%;
-
-  /*
-    From https://stackoverflow.com/questions/36418352/css-word-wrap-break-word-wont-work
-    Now, all the text wraps, even the long URLs, and the text no longer overflows the sides.
-  */
-  overflow-wrap: break-word;
-  word-wrap: break-word;
-  word-break: break-all;
-  word-break: break-word;
-  hyphens: auto;
 }
 
 /*----------------------------------------------------------------------------------------*/
